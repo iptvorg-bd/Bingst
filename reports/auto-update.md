@@ -1,6 +1,6 @@
 # IPTV Auto Update
 
-Generated: **2026-11-28T10:43:41.738022+00:00**
+Generated: **2026-11-29T10:47:48.754653+00:00**
 
 ## Summary
 
