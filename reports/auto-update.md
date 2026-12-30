@@ -1,13 +1,13 @@
 # IPTV Auto Update
 
-Generated: **2026-12-29T09:51:25.859644+00:00**
+Generated: **2026-12-30T09:41:23.294124+00:00**
 
 ## Summary
 
 - Final playlist entries: **800**
 - New primary channels: **0**
 - New backup streams: **0**
-- Rejected new candidates: **1512**
+- Rejected new candidates: **1510**
 - Duplicate URLs removed: **0**
 
 ## Category totals
@@ -34,19 +34,28 @@ Generated: **2026-12-29T09:51:25.859644+00:00**
 
 ## Blocked stream imports
 
+- **Jamuna TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/jamuna-tv-1/index.m3u8
+- **Channel 24** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-24-1/index.m3u8
+- **Independent TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/independent-tv-1/index.m3u8
+- **Islamic TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/islamic-tv-1/index.m3u8
+- **Channel S HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-s-hd-1/index.m3u8
+- **Rajdhani TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/rajdhani-tv-1/index.m3u8
+- **Nexus TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/nexus-tv-1/index.m3u8
+- **Mohona TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/mohona-tv-1/index.m3u8
+- **Global TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/global-tv-hd-1/index.m3u8
+- **Channel 9** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-9-1/index.m3u8
+- **Bijoy TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-1/index.m3u8
+- **Bangla TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bangla-tv-hd-1/index.m3u8
+- **Asian TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/asian-tv-1/index.m3u8
 - **Ten Cricket HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/ten-cricket-hd-1/index.m3u8
-- **Sony Sports Ten 5 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-5-hd-1/index.m3u8
-- **Sony Sports Ten 2 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-2-hd-1/index.m3u8
 - **Sony Sports Ten 1 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-1-hd-1/index.m3u8
+- **Sony Sports Ten 2 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-2-hd-1/index.m3u8
+- **Sony Sports Ten 5 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-5-hd-1/index.m3u8
 - **Euro Sport HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/euro-sport-hd-1/index.m3u8
-- **Star News HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/star-news-hd-1/index.m3u8
 - **KBS World** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/kbs-world-1/index.m3u8
 - **NHK World** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/nhk-world-1/index.m3u8
 - **CNA** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cna-1/index.m3u8
 - **CNN** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cnn-1/index.m3u8
-- **Jamuna TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/jamuna-tv-1/index.m3u8
-- **Channel 24** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-24-1/index.m3u8
-- **Independent TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/independent-tv-1/index.m3u8
 - **France 24** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/france-24-1/index.m3u8
 - **Euro News** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/euro-news-1/index.m3u8
 - **CGTN** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cgtn-1/index.m3u8
@@ -58,6 +67,7 @@ Generated: **2026-12-29T09:51:25.859644+00:00**
 - **Zee Anmol** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/zee-anmol-1/index.m3u8
 - **Zee Cafe HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/zee-cafe-hd-1/index.m3u8
 - **Zee Bangla** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-1/index.m3u8
+- **Star Jalsha** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/star-jalsha-1/index.m3u8
 - **Sony Aath** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-aath-1/index.m3u8
 - **Sony SAB HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sab-hd-1/index.m3u8
 - **Sony Entertainmaint HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-entertainmaint-hd-1/index.m3u8
@@ -66,17 +76,6 @@ Generated: **2026-12-29T09:51:25.859644+00:00**
 - **And TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/and-tv-1/index.m3u8
 - **Hum TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/hum-tv-1/index.m3u8
 - **Hum Sitarey** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/hum-sitarey-1/index.m3u8
-- **Islamic TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/islamic-tv-1/index.m3u8
-- **Channel 1 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-1-hd-1/index.m3u8
-- **Channel S HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-s-hd-1/index.m3u8
-- **Rajdhani TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/rajdhani-tv-1/index.m3u8
-- **Nexus TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/nexus-tv-1/index.m3u8
-- **Mohona TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/mohona-tv-1/index.m3u8
-- **Global TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/global-tv-hd-1/index.m3u8
-- **Channel 9** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-9-1/index.m3u8
-- **Bijoy TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-1/index.m3u8
-- **Bangla TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bangla-tv-hd-1/index.m3u8
-- **Asian TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/asian-tv-1/index.m3u8
 - **Al Jazeera** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/al-jazeera-1/index.m3u8
 - **Cartoon Network HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cartoon-network-hd-1/index.m3u8
 - **Discovery HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/discovery-hd-1/index.m3u8
@@ -790,19 +789,28 @@ Generated: **2026-12-29T09:51:25.859644+00:00**
 - **Televisa Telenovelas** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/televisa-telenovelas-1/index.m3u8
 - **SportOutdoor.tv** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sportoutdoortv-1/index.m3u8
 - **CGtv** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cgtv-1/index.m3u8
+- **Jamuna TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/jamuna-tv-1/index.m3u8
+- **Channel 24** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-24-1/index.m3u8
+- **Independent TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/independent-tv-1/index.m3u8
+- **Islamic TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/islamic-tv-1/index.m3u8
+- **Channel S HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-s-hd-1/index.m3u8
+- **Rajdhani TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/rajdhani-tv-1/index.m3u8
+- **Nexus TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/nexus-tv-1/index.m3u8
+- **Mohona TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/mohona-tv-1/index.m3u8
+- **Global TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/global-tv-hd-1/index.m3u8
+- **Channel 9** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-9-1/index.m3u8
+- **Bijoy TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-1/index.m3u8
+- **Bangla TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bangla-tv-hd-1/index.m3u8
+- **Asian TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/asian-tv-1/index.m3u8
 - **Ten Cricket HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/ten-cricket-hd-1/index.m3u8
-- **Sony Sports Ten 5 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-5-hd-1/index.m3u8
-- **Sony Sports Ten 2 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-2-hd-1/index.m3u8
 - **Sony Sports Ten 1 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-1-hd-1/index.m3u8
+- **Sony Sports Ten 2 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-2-hd-1/index.m3u8
+- **Sony Sports Ten 5 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sports-ten-5-hd-1/index.m3u8
 - **Euro Sport HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/euro-sport-hd-1/index.m3u8
-- **Star News HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/star-news-hd-1/index.m3u8
 - **KBS World** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/kbs-world-1/index.m3u8
 - **NHK World** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/nhk-world-1/index.m3u8
 - **CNA** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cna-1/index.m3u8
 - **CNN** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cnn-1/index.m3u8
-- **Jamuna TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/jamuna-tv-1/index.m3u8
-- **Channel 24** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-24-1/index.m3u8
-- **Independent TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/independent-tv-1/index.m3u8
 - **France 24** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/france-24-1/index.m3u8
 - **Euro News** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/euro-news-1/index.m3u8
 - **CGTN** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cgtn-1/index.m3u8
@@ -814,6 +822,7 @@ Generated: **2026-12-29T09:51:25.859644+00:00**
 - **Zee Anmol** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/zee-anmol-1/index.m3u8
 - **Zee Cafe HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/zee-cafe-hd-1/index.m3u8
 - **Zee Bangla** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/zee-bangla-1/index.m3u8
+- **Star Jalsha** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/star-jalsha-1/index.m3u8
 - **Sony Aath** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-aath-1/index.m3u8
 - **Sony SAB HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-sab-hd-1/index.m3u8
 - **Sony Entertainmaint HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/sony-entertainmaint-hd-1/index.m3u8
@@ -822,17 +831,6 @@ Generated: **2026-12-29T09:51:25.859644+00:00**
 - **And TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/and-tv-1/index.m3u8
 - **Hum TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/hum-tv-1/index.m3u8
 - **Hum Sitarey** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/hum-sitarey-1/index.m3u8
-- **Islamic TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/islamic-tv-1/index.m3u8
-- **Channel 1 HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-1-hd-1/index.m3u8
-- **Channel S HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-s-hd-1/index.m3u8
-- **Rajdhani TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/rajdhani-tv-1/index.m3u8
-- **Nexus TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/nexus-tv-1/index.m3u8
-- **Mohona TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/mohona-tv-1/index.m3u8
-- **Global TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/global-tv-hd-1/index.m3u8
-- **Channel 9** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/channel-9-1/index.m3u8
-- **Bijoy TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bijoy-tv-1/index.m3u8
-- **Bangla TV HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/bangla-tv-hd-1/index.m3u8
-- **Asian TV** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/asian-tv-1/index.m3u8
 - **Al Jazeera** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/al-jazeera-1/index.m3u8
 - **Cartoon Network HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/cartoon-network-hd-1/index.m3u8
 - **Discovery HD** — proxy/masking or URL-shortener host — https://iptvlive.ahmed-bd-org.workers.dev/discovery-hd-1/index.m3u8
